@@ -3,6 +3,7 @@ from typing import Any
 
 from prayoadmii_lib import console
 
+
 def _parse_value(value: str) -> Any:
     value = value.strip()
 
@@ -47,7 +48,7 @@ class Env:
         else:
             return data
 
-def load(filename: str | Path) -> Env:
+def load(filename: str | Path = ".env") -> Env:
     path = Path(filename)
 
     if not path.is_absolute():

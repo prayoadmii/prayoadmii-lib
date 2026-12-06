@@ -5,6 +5,7 @@ from typing import Any
 
 from prayoadmii_lib import console
 
+
 class Config:
     def __init__(self, path: Path, data: dict[str, Any]):
         self.path = path
