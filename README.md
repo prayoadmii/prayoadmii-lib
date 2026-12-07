@@ -6,7 +6,7 @@
 
 ### **What Is This?**
 
-**This Library Are Used To Help Me Developing My Project Faster My Moving Modules I Like To Use Into Dependable Library For Users To Install Later**
+**This Library Are Used To Help Me Developing My Project Faster By Moving Modules I Use Frequently To Add Into Library Requirements For Users To Install Later**
 
 ---
 
@@ -15,7 +15,7 @@
 **Currently This Library Have**
 
 - **Console (My Crazy Logging Library Made With `colorama` With Log Files Support)**
-- **ConfigLib (Read Config In Your Project!)**
+- **ConfigLib (Read Config In Your Project! Supporting .env And .toml)**
 
 ---
 
