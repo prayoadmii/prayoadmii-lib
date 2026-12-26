@@ -42,7 +42,7 @@ def _log(ForeColor = Fore.CYAN, LogType: str = "I", Output: str | None = None, C
     time = str(str(_GetTimeStamp("%Y-%m-%d %H:%M:%S.%f"))[:-3])
 
     log_msg = f"{str(time)} {str(Caller)} {str(LogType)} {"" if Output is None else str(Output)}"
-    print_msg = f"{str(time)} {Fore.CYAN}{str(Caller)}{Fore.RESET} {ForeColor}{str(LogType)}{Fore.RESET} {"" if Output is None else str(Output)}"
+    print_msg = f"{Fore.LIGHTBLACK_EX}{str(time)}{Fore.RESET} {Fore.CYAN}{str(Caller)}{Fore.RESET} {ForeColor}{str(LogType)}{Fore.RESET} {"" if Output is None else str(Output)}"
 
     print(str(print_msg), flush = True)
 
